@@ -1,0 +1,494 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/SandyGround.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/Windmill.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/trees/protos/Pine.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/trees/protos/Forest.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/dji/mavic/protos/Mavic2Pro.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/rocks/protos/Rock.proto"
+
+WorldInfo {
+  info [
+    "This demonstration shows a DJI Mavic 2 PRO flying over a rural area."
+    "After the drone has taken off, you can control it with the keyboard of your computer."
+  ]
+  title "DJI Mavic 2 PRO demo"
+  basicTimeStep 8
+  defaultDamping Damping {
+    linear 0.5
+    angular 0.5
+  }
+}
+Viewpoint {
+  orientation -0.04038755847208986 0.0063285541033423634 0.9991640478538169 2.831054919800449
+  position 2.755883818750772 -0.0861944509212202 -0.0568240926470801
+  near 0.2
+  follow "Mavic 2 PRO"
+  followSmoothness 0.2
+}
+TexturedBackground {
+  luminosity 3
+}
+TexturedBackgroundLight {
+}
+Floor {
+  size 400 400
+  tileSize 6 6
+  appearance SandyGround {
+  }
+}
+Solid {
+}
+Windmill {
+  translation -43.8656 -19.8433 0
+  rotation -7.19228e-09 2.6842e-08 1 0.523601
+}
+Windmill {
+  translation -44.258 -27.3356 0
+  rotation -7.19228e-09 2.6842e-08 1 0.523601
+  name "windmill(1)"
+}
+Windmill {
+  translation -46.2448 30.573 0
+  rotation -7.19228e-09 2.6842e-08 1 0.523601
+  name "windmill(2)"
+}
+Windmill {
+  translation -38.75 23.4 0
+  name "windmill(3)"
+}
+Pine {
+  translation -14.0083 -14.4828 0
+  rotation 0 0 1 2.61799
+}
+Pine {
+  translation -19.6195 -24.3783 0
+  rotation 0 0 1 2.87979
+  name "pine tree(1)"
+}
+Pine {
+  translation -3.32542 2.64185 0
+  rotation 0 0 1 0.261799
+  name "pine tree(3)"
+}
+Pine {
+  translation -2.2129 4.04205 0
+  name "pine tree(10)"
+}
+Pine {
+  translation -2.2129 -0.06795 0
+  name "pine tree(16)"
+}
+Pine {
+  translation -2.2129 -1.74795 0
+  name "pine tree(21)"
+}
+Pine {
+  translation -7.9229 -1.74795 0
+  name "pine tree(22)"
+}
+Pine {
+  translation -10.6729 -1.74795 0
+  name "pine tree(23)"
+}
+Pine {
+  translation -14.7429 -1.74795 0
+  name "pine tree(24)"
+}
+Pine {
+  translation -5.8829 -0.24795 0
+  name "pine tree(17)"
+}
+Pine {
+  translation -11.0229 0.46205 0
+  name "pine tree(18)"
+}
+Pine {
+  translation -14.6629 -0.24795 0
+  name "pine tree(19)"
+}
+Pine {
+  translation -19.8129 -0.24795 0
+  name "pine tree(20)"
+}
+Rock {
+  translation -2.75 1.57 0.07
+  color 0.500008 0.372992 0.10573
+}
+Rock {
+  translation -2.75 1.91 0.07
+  name "rock(3)"
+  color 0.500008 0.372992 0.10573
+}
+Rock {
+  translation -1.61 1.91 0.07
+  name "rock(4)"
+  color 0.500008 0.372992 0.10573
+}
+Rock {
+  translation -1.83 1.77 0.09
+  name "rock(5)"
+  color 0.500008 0.372992 0.10573
+}
+Rock {
+  translation -1.83 1.57 0.09
+  name "rock(6)"
+  color 0.500008 0.372992 0.10573
+}
+Rock {
+  translation -2.23 1.57 0.07
+  name "rock(1)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -1.88 1.2 0.07
+  name "rock(2)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -4.82 1.2 0.07
+  name "rock(7)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -4.82 1.62 0.07
+  name "rock(8)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -3.74 1.73 0.07
+  name "rock(9)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -4.57 2.75 0.07
+  name "rock(10)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -2.44 2.75 0.07
+  name "rock(11)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -2.44 2.56 0.07
+  name "rock(12)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -2.04 2.56 0.07
+  name "rock(13)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -1.6 2.42 0.07
+  name "rock(14)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -1.6 3.53 0.07
+  name "rock(40)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -1.96 3.53 0.07
+  name "rock(41)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -1.61 3.92 0.07
+  name "rock(42)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -1.28 3.92 0.07
+  name "rock(43)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -1.6 0.32 0.07
+  name "rock(15)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -1.6 -0.38 0.07
+  name "rock(16)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -2.89 -0.38 0.07
+  name "rock(17)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -2.89 -0.74 0.07
+  name "rock(18)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -1.9 -0.74 0.07
+  name "rock(19)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -1.9 -0.51 0.07
+  name "rock(20)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -5.25 -0.51 0.07
+  name "rock(21)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -5.25 -0.92 0.07
+  name "rock(22)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -5.94 -0.92 0.07
+  name "rock(23)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -4.55 -0.92 0.07
+  name "rock(24)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -4.55 -0.51 0.07
+  name "rock(25)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -4.55 -0.07 0.07
+  name "rock(26)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -5.07 0.31 0.07
+  name "rock(27)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -4 0.31 0.07
+  name "rock(28)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -4 2.72 0.07
+  name "rock(29)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -5.52 2.72 0.21
+  name "rock(30)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -7.13 2.72 0.21
+  name "rock(31)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -7.13 0.13 0.21
+  name "rock(32)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -7.13 0.13 0.21
+  name "rock(33)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -5.97 0.13 0.21
+  name "rock(34)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -5.97 0.38 0.21
+  name "rock(35)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -5.97 1.74 0.21
+  name "rock(36)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -4.86 1.74 0.21
+  name "rock(37)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -4.86 1.57 0.21
+  name "rock(38)"
+  color 0.605234 0.425437 0.0174105
+}
+Rock {
+  translation -4.86 1.57 0.21
+  rotation 1 0 0 -0.785395307179586
+  name "rock(39)"
+  color 0.605234 0.425437 0.0174105
+}
+Pine {
+  translation -5.0729 2.12205 0
+  name "pine tree(7)"
+}
+Pine {
+  translation -5.0729 4.78205 0
+  name "pine tree(12)"
+}
+Pine {
+  translation -8.2729 2.12205 0
+  name "pine tree(8)"
+}
+Pine {
+  translation -8.2729 4.46205 0
+  name "pine tree(11)"
+}
+Pine {
+  translation -12.3329 2.12205 0
+  name "pine tree(9)"
+}
+Pine {
+  translation -16.2329 2.12205 0
+  name "pine tree(14)"
+}
+Pine {
+  translation -12.3329 5.16205 0
+  name "pine tree(13)"
+}
+Pine {
+  translation -17.3029 5.16205 0
+  name "pine tree(15)"
+}
+Pine {
+  translation -10.6926 -25.1339 0
+  name "pine tree(4)"
+}
+Pine {
+  translation -14.3441 14.5621 0
+  name "pine tree(5)"
+}
+Pine {
+  translation -26.6328 -7.1707 0
+  name "pine tree(6)"
+}
+Pine {
+  translation -9.37029 14.0209 0
+  rotation 0 0 1 -2.6179953071795863
+  name "pine tree(2)"
+}
+Forest {
+  translation 0 0 -0.01
+  shape [
+    200 200
+    200 0
+    50 0
+    50 50
+    -50 50
+    -50 -50
+    50 -50
+    50 0
+    200 0
+    200 -200
+    -200 -200
+    -200 200
+  ]
+  density 0.01
+  type "cherry tree"
+  randomSeed 1
+  maxHeight 12
+  minHeight 6
+  maxRadius 6
+  minRadius 3
+}
+Mavic2Pro {
+  hidden position_0_0 -3.4003518931162215e-09
+  hidden linearVelocity_0 0.00013764908977106555 0.00021945339292436645 8.391530077765198e-07
+  hidden angularVelocity_0 3.0161016559812234e-07 -5.9486839152782254e-06 0.0015718243738956966
+  hidden position_5_0 -7.170293837461628e-07
+  hidden linearVelocity_5 5.971420764708358e-05 3.551301868402186e-05 1.5797150819954844e-07
+  hidden angularVelocity_5 3.016654535085934e-07 -5.9487222226840094e-06 0.0015718103642539632
+  hidden rotation_6 0 -1 0 7.17115963430168e-07
+  hidden position_6_0 1.1444954591623819e-06
+  hidden linearVelocity_6 6.890296958416374e-05 3.54182974703241e-05 1.552346059039676e-07
+  hidden angularVelocity_6 3.8436730536212724e-07 -5.714206153047839e-06 0.0015718100602899042
+  hidden rotation_7 1 0 0 1.144579909424292e-06
+  hidden linearVelocity_7 8.078836083064329e-05 2.9848346788551813e-05 1.3207649459366415e-07
+  hidden angularVelocity_7 9.025873884682662e-07 -5.896950157560669e-06 0.001571812573107375
+  translation -4.636815809926516 1.9301860651561282 0.9851755458615545
+  rotation -0.002182222079260277 0.001002560951067212 0.9999971163850103 2.8025745055147935
+  cameraSlot [
+    Group {
+      children [
+        Pen {
+          translation 0 0 0.01
+          rotation 0.5853568399660901 0.007850137853807853 0.810737778347962 -1.257735307179586
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 1 1 0
+              }
+              geometry Box {
+                size 0.02 0.02 0.2
+              }
+            }
+          ]
+          inkColor 1 0 0
+          inkDensity 1
+          leadSize 1
+          maxDistance 100000
+        }
+        Emitter {
+          name "point_emitter"
+        }
+        DistanceSensor {
+          name "paint_nozzle"
+          type "laser"
+        }
+      ]
+    }
+    Camera {
+      translation 0 0 0.02
+      rotation 0.3210539108564339 -0.9431457381269264 0.08602617611404235 -1.3318153071795864
+      children [
+        Pose {
+          translation 0.441694 0 0.00240692
+          rotation 0 1 0 -1.5707953071795862
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0 1 0
+                transparency 0.7
+                metalness 0
+              }
+              geometry Cone {
+                bottomRadius 0.5
+                height 1
+              }
+            }
+          ]
+          translationStep 0
+        }
+      ]
+      width 400
+      height 240
+      near 0.2
+    }
+  ]
+}
+Robot {
+  children [
+    Receiver {
+      name "paint_receiver"
+    }
+  ]
+  name "WorldSupervisor"
+  controller "point_supervisor"
+  supervisor TRUE
+}
